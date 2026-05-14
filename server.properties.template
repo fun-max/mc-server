@@ -1,0 +1,157 @@
+# Minecraft Server Configuration Template
+# This file will be auto-generated on first server run.
+# Edit these settings BEFORE starting the server for the first time,
+# or after starting, then restart the server for changes to apply.
+
+# ============================================================
+# NETWORK SETTINGS
+# ============================================================
+
+# Maximum number of players that can join
+max-players=50
+
+# Server port (default Minecraft port)
+server-port=25565
+
+# Server IP (leave blank to accept all connections)
+server-ip=
+
+# ============================================================
+# GAMEPLAY SETTINGS
+# ============================================================
+
+# Game difficulty: peaceful, easy, normal, hard
+difficulty=normal
+
+# Allow PvP (player vs player combat)
+pvp=true
+
+# Hardcore mode (permadeath)
+hardcore=false
+
+# ============================================================
+# WORLD SETTINGS
+# ============================================================
+
+# World name
+level-name=world
+
+# World seed (leave blank for random)
+level-seed=
+
+# World type: default, flat, large_biomes, amplified
+level-type=default
+
+# View distance (3-32, higher = better view but worse performance)
+view-distance=10
+
+# Simulation distance (how far chunks are simulated)
+simulation-distance=10
+
+# ============================================================
+# SPAWN SETTINGS
+# ============================================================
+
+# Spawn protection radius (0 = disabled)
+spawn-protection=0
+
+# Force spawn location for new players
+force-gamemode=false
+
+# Default game mode: survival, creative, adventure, spectator
+gamemode=survival
+
+# ============================================================
+# FEATURES
+# ============================================================
+
+# Enable command blocks
+enable-command-block=false
+
+# Enable query (server query protocol)
+enable-query=false
+
+# Enable RCON (remote console)
+enable-rcon=false
+
+# Allow flight in survival mode
+allow-flight=false
+
+# Mob spawning
+spawn-monsters=true
+spawn-animals=true
+spawn-npcs=true
+
+# ============================================================
+# ADVANCED
+# ============================================================
+
+# Server description (shown in server list)
+motd=\u00A76My Awesome Minecraft Server
+
+# Maximum world size
+max-world-size=59999968
+
+# Server icon (place icon.png in same directory)
+# icon=server-icon.png
+
+# RCON password (if enabled)
+# rcon.password=
+
+# Query port
+# query.port=25565
+
+# ============================================================
+# PERFORMANCE SETTINGS
+# ============================================================
+
+# Rate at which player position updates are sent
+network-compression-threshold=256
+
+# Chat mode: enabled, system, hidden
+chat-mode=0
+
+# Allow cheats
+allow-cheats=false
+
+# ============================================================
+# Java Settings
+# ============================================================
+
+# In start.sh, adjust these JVM arguments for performance:
+# -Xmx22G        = Maximum heap size (use 16-22GB for 24GB total)
+# -Xms22G        = Initial heap size (match -Xmx)
+# -XX:+UseG1GC   = Garbage collector (G1 is best for large servers)
+
+# For lower-end systems, reduce these values:
+# -Xmx8G -Xms8G  (supports ~15-20 players)
+# -Xmx12G -Xms12G (supports ~25-40 players)
+
+# ============================================================
+# EXAMPLE CONFIGURATIONS
+# ============================================================
+
+# Small Private Server (5-10 players):
+# max-players=10
+# view-distance=8
+# difficulty=normal
+# pvp=true
+
+# Medium Community Server (15-25 players):
+# max-players=25
+# view-distance=10
+# difficulty=hard
+# pvp=false
+
+# Large Public Server (30+ players):
+# max-players=50
+# view-distance=8
+# simulation-distance=8
+# difficulty=hard
+
+# Creative Server:
+# gamemode=creative
+# pvp=false
+# spawn-protection=50
+# allow-flight=true
+# allow-cheats=true

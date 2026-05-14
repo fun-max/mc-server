@@ -1,0 +1,35 @@
+# Paper Server files - too large for Git
+paper-server/paper-*.jar
+paper-server/world/
+paper-server/world_nether/
+paper-server/world_the_end/
+paper-server/logs/
+paper-server/crash-reports/
+paper-server/*.log
+
+# Server configs (generated, don't need to commit)
+paper-server/server.properties
+paper-server/ops.json
+paper-server/whitelist.json
+paper-server/banned-ips.json
+paper-server/banned-players.json
+
+# Plugins (usually not needed in repo, manage separately)
+paper-server/plugins/
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backups
+*.tar.gz
+*.zip
+*.bak
+
+# Temp files
+*.tmp
+.cache/
